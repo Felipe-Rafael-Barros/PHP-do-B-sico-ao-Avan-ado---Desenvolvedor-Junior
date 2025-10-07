@@ -1,0 +1,21 @@
+EM métodos e variáveis dentro de class, temos os 3 tipo e suas funções:
+
+PUBLIC(Todos): 
+- Pode chamar e modificar fora da classe
+- Classe Filha Herda
+- Acessivel a qualquer parte da classe
+
+PRIVATE(Só a própria classe)
+- Não pode chamar e modificar fora da classe(apenas com um método interno da classe)
+- Classe Filha não Herda
+- Acessivel apenas dentro de um método da classe
+
+PROTECTED(Própria classe + classes filhas)
+- Não pode chamar e modificar fora da classe(apenas com um método interno da classe)
+- Classe Filha Herda
+- Acessivel apenas dentro de um método da classe
+
+PRIVATE E PROTECTED Muito semelhantes porém uma é herda e outra não
+
+-----------------------------------------------------------------------
+
